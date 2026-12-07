@@ -36,11 +36,13 @@ The longest possible sequence is **25 steps**. Clear all 25 levels to beat the g
 
 ## Hardware Circuit
 
-![Hardware circuit](media/hardware-circuit.jpg)
+![Hardware circuit](<img width="1125" height="1599" alt="image" src="https://github.com/user-attachments/assets/a9031b24-2e80-4830-8f67-bda21bcb47ff" />
+)
 
 ### Tinkercad Simulation / Circuit Diagram
 
-![Tinkercad circuit diagram](media/tinkercad-circuit.png)
+![Tinkercad circuit diagram](<img width="1505" height="1273" alt="image" src="https://github.com/user-attachments/assets/1e59d964-52d7-42b9-b7e8-deb6cf4231f6" />
+)
 
 ### Components
 
