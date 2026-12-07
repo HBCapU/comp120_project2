@@ -2,18 +2,13 @@
 
 **COMP 120 – Project 2**
 
+By: Hunter and Audrey
+
 A two-button take on the classic *Simon Says* memory game, built on an Arduino Uno R3. The Arduino flashes a random sequence on two LEDs; you repeat it with two buttons. Each time you get it right, the sequence grows by one step, up to **25 steps**. A piezo buzzer plays a startup tune, a beep for every correct round and a game-over tune when you miss.
 
 ![Gameplay demo](media/gameplay-demo.gif)
 
 ▶️ [Watch the full gameplay video with sound](media/gameplay-demo.mp4)
-
----
-
-## Group Members
-
-- Audrey
-- Hunter
 
 ---
 
